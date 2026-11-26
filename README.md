@@ -1522,6 +1522,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### SDKs & API Development Tools
 
+- [Scalekit](https://github.com/scalekit-inc/scalekit-sdk-python) - Tooling and auth layer for AI agents with 1,100+ connectors / 55,000+ tools, OAuth-protected access, and hosted MCP. ![GitHub stars](https://img.shields.io/github/stars/scalekit-inc/scalekit-sdk-python?style=social)
 - [Vercel AI SDK](https://github.com/vercel/ai) - Provider-agnostic TypeScript toolkit for building AI-powered applications and agents. Unified API for OpenAI, Anthropic, Google, and 20+ providers with first-class streaming, tool-calling, and structured output support. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vercel/ai?style=social)
 - [GitHub Copilot SDK](https://github.com/github/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services. Production-tested agent runtime with planning, tool invocation, and context management. Build Copilot-style agents without writing your own orchestration. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/github/copilot-sdk?style=social)
 - [IBM MCP Context Forge](https://github.com/IBM/mcp-context-forge) - Gateway and registry for MCP/A2A/REST APIs with unified discovery, routing, and guardrails for production agent integrations. ![GitHub stars](https://img.shields.io/github/stars/IBM/mcp-context-forge?style=social)
